@@ -5,7 +5,8 @@ import math
 cuaca_harian = [
     {"hari": "Senin", "suhu": 27, "kelembaban": 70},
     {"hari": "Selasa", "suhu": 30, "kelembaban": 60},
-    {"hari": "Rabu", "suhu": 26, "kelembaban": 80}
+    {"hari": "Rabu", "suhu": 26, "kelembaban": 80},
+    {"hari": "Kamis", "suhu": 28, "kelembaban": 67}
 ]
 
 hari_ini = datetime.date.today().strftime("%A") # Library datetime
